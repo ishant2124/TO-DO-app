@@ -1,16 +1,99 @@
-# React + Vite
+# 📝 React Todo App (with Undo/Redo + History)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Todo application built using **React.js**, featuring state management, undo/redo functionality, and a clean UI. This project demonstrates component-based architecture and practical use of React Hooks.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- ➕ Add new tasks
+- ✏️ Edit existing tasks
+- 🗑 Delete tasks
+- ✔ Mark tasks as completed
+- ↩️ Undo / Redo actions
+- 💾 Persistent storage using LocalStorage
+- 📜 Action history tracking
+- 🎨 Clean and responsive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js (Functional Components)
+- React Hooks (useState, useEffect)
+- JavaScript (ES6+)
+- CSS3 (Custom styling)
+- LocalStorage API
+
+---
+
+## 🧠 Key Concepts Implemented
+
+- Component-based architecture
+- State management using hooks
+- Immutable state updates
+- Undo/Redo system using past/future stacks
+- Controlled components (form handling)
+- Persistent client-side storage
+
+---
+
+## 📂 Project Structure
+
+src/
+│── components/
+│ ├── TodoInput.jsx
+│ ├── TodoList.jsx
+│ └── TodoItem.jsx## ⚙️ How to Run Locally
+
+```
+
+bash
+# Clone the repository
+git clone https://github.com/your-username/todo-app.git
+
+# Move into project folder
+cd todo-app
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+│
+│── App.jsx
+│── index.css
+│── main.jsx
+```
+
+
+💡 What I Learned
+How to manage complex state in React
+Building undo/redo systems using stacks
+Structuring reusable components
+Handling side effects with useEffect
+Improving UI/UX with simple CSS animations
+Persisting data using LocalStorage
+
+📈 Future Improvements
+Drag & drop task reordering
+Dark mode support
+Filters (All / Active / Completed)
+Backend integration (MongoDB / Firebase)
+User authentication
+
+👨‍💻 Author
+
+Built by Ishant
+Aspiring Software Developer 🚀
+
+---
+
+
+
+
+
+
+
+
+
